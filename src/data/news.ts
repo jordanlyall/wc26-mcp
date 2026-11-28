@@ -2,6 +2,58 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "9a3aa39c999c",
+    "title": "England call up Wubben-Moy for World Cup play-off",
+    "date": "2026-11-28",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
+    "summary": "England call up Wubben-Moy for World Cup play-off",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-28T16:42:49.765Z"
+  },
+  {
+    "id": "9a3aa39c999c",
+    "title": "England call up Wubben-Moy for World Cup play-off",
+    "date": "2026-11-28",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
+    "summary": "England call up Wubben-Moy for World Cup play-off",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-28T16:42:49.765Z"
+  },
+  {
+    "id": "94bd2925055f",
+    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+    "date": "2026-11-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+    "summary": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-28T16:42:49.765Z"
+  },
+  {
+    "id": "1f310e352132",
+    "title": "Steph Catley celebrates milestone as Matildas battle past Colombia in feisty Canberra friendly",
+    "date": "2026-11-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/28/steph-catley-celebrates-milestone-as-matildas-battle-past-colombia-in-feisty-canberra-friendly",
+    "summary": "Steph Catley celebrates milestone as Matildas battle past Colombia in feisty Canberra friendly",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-28T16:42:49.765Z"
+  },
+  {
     "id": "07b2a8072b48",
     "title": "Goodwin backs Sapsford for Australia call-up - gossip",
     "date": "2026-11-27",
@@ -2847,31 +2899,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-10-29T15:02:54.898Z"
-  },
-  {
-    "id": "12ea73fb8534",
-    "title": "Kuyt named Fenerbahce interim boss before Liverpool tie",
-    "date": "2026-10-28",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5398300x0nyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kuyt named Fenerbahce interim boss before Liverpool tie",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-28T14:57:23.786Z"
-  },
-  {
-    "id": "5289a21c30b2",
-    "title": "Kylian Mbappé’s China crisis shows how sensitive Mao’s legacy remains",
-    "date": "2026-10-28",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/oct/28/kylian-mbappe-china-crisis-shows-how-sensitive-maos-legacy-remains",
-    "summary": "Kylian Mbappé’s China crisis shows how sensitive Mao’s legacy remains",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-28T14:57:23.786Z"
   }
 ];
