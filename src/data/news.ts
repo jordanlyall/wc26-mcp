@@ -2,6 +2,84 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "50394592440d",
+    "title": "Will Wilkinson's story lead to a sixth World Cup? ",
+    "date": "2026-11-29",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Will Wilkinson's story lead to a sixth World Cup? ",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-29T16:49:12.840Z"
+  },
+  {
+    "id": "50394592440d",
+    "title": "Will Wilkinson's story lead to a sixth World Cup? ",
+    "date": "2026-11-29",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Will Wilkinson's story lead to a sixth World Cup? ",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-29T16:49:12.840Z"
+  },
+  {
+    "id": "6d224fd0ae86",
+    "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+    "date": "2026-11-29",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-29T16:49:12.840Z"
+  },
+  {
+    "id": "b702b31abbce",
+    "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+    "date": "2026-11-29",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+    "summary": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-29T16:49:12.840Z"
+  },
+  {
+    "id": "76f3f93c4b54",
+    "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+    "date": "2026-11-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+    "summary": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-29T16:49:12.840Z"
+  },
+  {
+    "id": "3bd55c8da4bb",
+    "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+    "date": "2026-11-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+    "summary": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-29T16:49:12.840Z"
+  },
+  {
     "id": "9a3aa39c999c",
     "title": "England call up Wubben-Moy for World Cup play-off",
     "date": "2026-11-28",
@@ -2873,31 +2951,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-10-30T14:55:33.232Z"
-  },
-  {
-    "id": "f6a761a9ea7d",
-    "title": "Everton drop Jack Grealish from Carabao Cup tie over ‘breach of club discipline’",
-    "date": "2026-10-29",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/oct/29/jack-grealish-axed-everton-breach-club-discipline-newcastle-caraboao-cup",
-    "summary": "Everton drop Jack Grealish from Carabao Cup tie over ‘breach of club discipline’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-30T14:55:33.232Z"
-  },
-  {
-    "id": "bfae0357afc0",
-    "title": "England’s Ivan Toney to stand trial during Euro 2028 after denying assault charge",
-    "date": "2026-10-29",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/oct/29/ivan-toney-trial-during-euro-2028-denies-assault-charge",
-    "summary": "England’s Ivan Toney to stand trial during Euro 2028 after denying assault charge",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-29T15:02:54.898Z"
   }
 ];
