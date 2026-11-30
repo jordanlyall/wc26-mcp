@@ -2,6 +2,19 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "695174710ca9",
+    "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
+    "date": "2026-11-30",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+    "summary": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-11-30T20:58:49.244Z"
+  },
+  {
     "id": "50394592440d",
     "title": "Will Wilkinson's story lead to a sixth World Cup? ",
     "date": "2026-11-29",
@@ -2912,44 +2925,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-10-31T14:24:27.640Z"
-  },
-  {
-    "id": "952b0964d026",
-    "title": "Holsgrove hungry for Scotland chance - gossip",
-    "date": "2026-10-30",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwx281gzv1xlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Holsgrove hungry for Scotland chance - gossip",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-30T14:55:33.232Z"
-  },
-  {
-    "id": "6748d88ec52e",
-    "title": "Forest Green launch legal proceedings against Savage departure, England win controversial U-15 World Cup match, and more – football live",
-    "date": "2026-10-30",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/live/2026/oct/30/premier-league-news-carabao-cup-and-wcl-reaction-and-more-football-live",
-    "summary": "Forest Green launch legal proceedings against Savage departure, England win controversial U-15 World Cup match, and more – football live",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-30T14:55:33.232Z"
-  },
-  {
-    "id": "2b3a43505834",
-    "title": "Roster rifts, police raids and Son’s uncertain future leave South Korea at a crossroads",
-    "date": "2026-10-30",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/oct/30/south-korea-national-team-scandals-son-heung-min",
-    "summary": "Roster rifts, police raids and Son’s uncertain future leave South Korea at a crossroads",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-30T14:55:33.232Z"
   }
 ];
