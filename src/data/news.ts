@@ -2,6 +2,123 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "52654ee34d3f",
+    "title": "Have England made most of lengthy World Cup qualification?",
+    "date": "2026-12-01",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+    "summary": "Have England made most of lengthy World Cup qualification?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "e9adbe88a8f2",
+    "title": "Norway comeback sinks Wales in World Cup play-off",
+    "date": "2026-12-01",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+    "summary": "Norway comeback sinks Wales in World Cup play-off",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "167c53fdd325",
+    "title": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+    "date": "2026-12-01",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo?at_medium=RSS&at_campaign=rss",
+    "summary": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "52654ee34d3f",
+    "title": "Have England made most of lengthy World Cup qualification?",
+    "date": "2026-12-01",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+    "summary": "Have England made most of lengthy World Cup qualification?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "5dca694d44e9",
+    "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+    "date": "2026-12-01",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+    "summary": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "bfff564905b5",
+    "title": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
+    "date": "2026-12-01",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
+    "summary": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "f4695954d1b5",
+    "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+    "date": "2026-12-01",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+    "summary": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "920a9e775bee",
+    "title": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+    "date": "2026-12-01",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+    "summary": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
+    "id": "d82b76609154",
+    "title": "Renée Slegers departs Arsenal plus the World Cup playoffs – Women’s Football Weekly",
+    "date": "2026-12-01",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/audio/2026/dec/01/renee-slegers-departs-arsenal-plus-world-cup-playoffs-womens-football-weekly-podcast",
+    "summary": "Renée Slegers departs Arsenal plus the World Cup playoffs – Women’s Football Weekly",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-02T05:32:49.492Z"
+  },
+  {
     "id": "695174710ca9",
     "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
     "date": "2026-11-30",
@@ -2912,18 +3029,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "37e23891a6b0",
-    "title": "No big deal: how Mac Allister shook off contract doubts to fire Liverpool’s revival",
-    "date": "2026-10-31",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/oct/31/how-alexis-mac-allister-shook-off-contract-doubts-liverpool-revival",
-    "summary": "No big deal: how Mac Allister shook off contract doubts to fire Liverpool’s revival",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-10-31T14:24:27.640Z"
   }
 ];
