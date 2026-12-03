@@ -2,6 +2,84 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "e0bb2e3c1dfb",
+    "title": "Cutting edge proves costly for 'surprised' Scotland",
+    "date": "2026-12-02",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
+    "summary": "Cutting edge proves costly for 'surprised' Scotland",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-03T09:59:10.076Z"
+  },
+  {
+    "id": "c33a59225df4",
+    "title": "Bournemouth’s winning run ends in gritty Brighton draw as Tuchel watches on",
+    "date": "2026-12-02",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/02/bournemouth-brighton-premier-league-match-report",
+    "summary": "Bournemouth’s winning run ends in gritty Brighton draw as Tuchel watches on",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-03T09:59:10.076Z"
+  },
+  {
+    "id": "13b4b7241285",
+    "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
+    "date": "2026-12-02",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
+    "summary": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-03T09:59:10.076Z"
+  },
+  {
+    "id": "c8ca1fafde6b",
+    "title": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
+    "date": "2026-12-02",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/02/football-prophecies-the-grandchildren-who-were-correctly-predicted-to-play-for-their-country",
+    "summary": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-03T09:59:10.076Z"
+  },
+  {
+    "id": "ce9d613f76ef",
+    "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+    "date": "2026-12-02",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+    "summary": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-03T09:59:10.076Z"
+  },
+  {
+    "id": "59766aa3f4be",
+    "title": "Another Copa América in the US proves world soccer’s priority is money, not growth",
+    "date": "2026-12-02",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
+    "summary": "Another Copa América in the US proves world soccer’s priority is money, not growth",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-03T09:59:10.076Z"
+  },
+  {
     "id": "52654ee34d3f",
     "title": "Have England made most of lengthy World Cup qualification?",
     "date": "2026-12-01",
@@ -2925,109 +3003,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-03T15:59:23.766Z"
-  },
-  {
-    "id": "94ebdc41585b",
-    "title": "Key questions as Pocognoli prepares to name Scotland squad",
-    "date": "2026-11-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckpqg82yxqgyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Key questions as Pocognoli prepares to name Scotland squad",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "8099bc9413dd",
-    "title": "Hellberg unsure of 'brilliant' Lankshear's England chances",
-    "date": "2026-11-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6jdm4n5l7rlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Hellberg unsure of 'brilliant' Lankshear's England chances",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "d706302bb4b7",
-    "title": "Falkirk brick wall Bain boosts Scotland chances",
-    "date": "2026-11-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65ynz5ve125o?at_medium=RSS&at_campaign=rss",
-    "summary": "Falkirk brick wall Bain boosts Scotland chances",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "94ebdc41585b",
-    "title": "Key questions as Pocognoli names Scotland squad",
-    "date": "2026-11-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckpqg82yxqgyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Key questions as Pocognoli names Scotland squad",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "d706302bb4b7",
-    "title": "Falkirk brick wall Bain boosts Scotland chances",
-    "date": "2026-11-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65ynz5ve125o?at_medium=RSS&at_campaign=rss",
-    "summary": "Falkirk brick wall Bain boosts Scotland chances",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "335e51f79bb0",
-    "title": "'Dundee Utd want permanent Cameron signing' - gossip",
-    "date": "2026-11-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmgqwj54vjg1o?at_medium=RSS&at_campaign=rss",
-    "summary": "'Dundee Utd want permanent Cameron signing' - gossip",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "90701eebebb6",
-    "title": "Unai Simón caps myth-making week with another extraordinary night | Sid Lowe",
-    "date": "2026-11-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/02/unai-simon-athletic-club-la-liga-myth-making-week-la-liga",
-    "summary": "Unai Simón caps myth-making week with another extraordinary night | Sid Lowe",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
-  },
-  {
-    "id": "80d7d2c79607",
-    "title": "Harry Kane’s Ballon d’Or party gives way to anxiety-filled hangover for Bayern Munich | Andy Brassell",
-    "date": "2026-11-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/02/harry-kane-ballon-dor-bayern-munich-hangover-borussia-dortmund-bundesliga",
-    "summary": "Harry Kane’s Ballon d’Or party gives way to anxiety-filled hangover for Bayern Munich | Andy Brassell",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-02T18:00:54.236Z"
   }
 ];
