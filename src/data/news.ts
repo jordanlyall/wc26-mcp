@@ -2,6 +2,110 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "b8424b2670e0",
+    "title": "England unthinkable without 150-cap Bronze",
+    "date": "2026-12-04",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+    "summary": "England unthinkable without 150-cap Bronze",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "9abc1bcce221",
+    "title": "Bronze set to hit 150 - but who has most England Women caps?",
+    "date": "2026-12-04",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+    "summary": "Bronze set to hit 150 - but who has most England Women caps?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "b8424b2670e0",
+    "title": "England unthinkable without 150-cap Bronze",
+    "date": "2026-12-04",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+    "summary": "England unthinkable without 150-cap Bronze",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "9abc1bcce221",
+    "title": "Bronze set to hit 150 - but who has most England Women caps?",
+    "date": "2026-12-04",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
+    "summary": "Bronze set to hit 150 - but who has most England Women caps?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "4f5da4db5533",
+    "title": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
+    "date": "2026-12-04",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap",
+    "summary": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "18291bf416dd",
+    "title": "Premier League: 10 things to look out for this weekend",
+    "date": "2026-12-04",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
+    "summary": "Premier League: 10 things to look out for this weekend",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "6f69acc3e68b",
+    "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
+    "date": "2026-12-04",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
+    "summary": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
+    "id": "1134aa01050f",
+    "title": "Football Daily | Jog on, bonito: Brazilian relegation battle grinds to a halt as giants felled",
+    "date": "2026-12-03",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/03/brazilian-relegation-battle-botafogo-gremio-internacional-football-daily-newsletter",
+    "summary": "Football Daily | Jog on, bonito: Brazilian relegation battle grinds to a halt as giants felled",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-04T16:43:46.199Z"
+  },
+  {
     "id": "e0bb2e3c1dfb",
     "title": "Cutting edge proves costly for 'surprised' Scotland",
     "date": "2026-12-02",
@@ -2860,148 +2964,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "7ba71a3f0f7c",
-    "title": "Man Utd eye Man City's Ait-Nouri - Wednesday's gossip",
-    "date": "2026-11-03",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c3vgx8qkqx4jo?at_medium=RSS&at_campaign=rss",
-    "summary": "Man Utd eye Man City's Ait-Nouri - Wednesday's gossip",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "92e7a6dce25e",
-    "title": "Pocognoli focus on Scotland tidy-up as Euros loom",
-    "date": "2026-11-03",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cknv0n96er9po?at_medium=RSS&at_campaign=rss",
-    "summary": "Pocognoli focus on Scotland tidy-up as Euros loom",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "92e7a6dce25e",
-    "title": "Pocognoli focus on Scotland tidy-up as Euros loom",
-    "date": "2026-11-03",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cknv0n96er9po?at_medium=RSS&at_campaign=rss",
-    "summary": "Pocognoli focus on Scotland tidy-up as Euros loom",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "770796ea2bad",
-    "title": "Arteta backs Saliba’s readiness to return for Arsenal at Slavia Prague",
-    "date": "2026-11-03",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/03/arteta-backs-salibas-readiness-to-return-for-arsenal-at-slavia-prague",
-    "summary": "Arteta backs Saliba’s readiness to return for Arsenal at Slavia Prague",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "294c0458ff3c",
-    "title": "Lennart Karl steals in behind Atlético Madrid to inspire Bayern Munich win",
-    "date": "2026-11-03",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/03/atletico-madrid-bayern-munich-champions-league-match-report",
-    "summary": "Lennart Karl steals in behind Atlético Madrid to inspire Bayern Munich win",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "bc40d2917d04",
-    "title": "Phil Foden sets sights on England recall and says he has had no contact with Tuchel",
-    "date": "2026-11-03",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/03/phil-foden-sets-sights-on-england-recall-and-says-hes-had-no-contact-with-tuchel",
-    "summary": "Phil Foden sets sights on England recall and says he has had no contact with Tuchel",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "d8ae5e60ac5a",
-    "title": "Asian Cup postponement leaves Socceroos, FA and coach Tony Popovic at crossroads | Joey Lynch",
-    "date": "2026-11-03",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/blog/2026/nov/04/asian-cup-afc-postponed-socceroos-football-australia-tony-popovich",
-    "summary": "Asian Cup postponement leaves Socceroos, FA and coach Tony Popovic at crossroads | Joey Lynch",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "b3ac3068f2fa",
-    "title": "McTominay returns as Penrice earns first Scotland call",
-    "date": "2026-11-03",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6wyvr870d8do?at_medium=RSS&at_campaign=rss",
-    "summary": "McTominay returns as Penrice earns first Scotland call",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-03T15:59:23.766Z"
-  },
-  {
-    "id": "b3ac3068f2fa",
-    "title": "McTominay returns as Penrice earns first Scotland call",
-    "date": "2026-11-03",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6wyvr870d8do?at_medium=RSS&at_campaign=rss",
-    "summary": "McTominay returns as Penrice earns first Scotland call",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-03T15:59:23.766Z"
-  },
-  {
-    "id": "d0e6fb403f83",
-    "title": "AFC postpones Asian Cup in Saudi Arabia to late 2027 due to conflict in Middle East",
-    "date": "2026-11-03",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/03/2027-asian-cup-saudi-arabia-postponed-conflict-middle-east",
-    "summary": "AFC postpones Asian Cup in Saudi Arabia to late 2027 due to conflict in Middle East",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-03T15:59:23.766Z"
-  },
-  {
-    "id": "aeececc5acfb",
-    "title": "Socceroos and Matildas sue Football Australia over revenue share dispute",
-    "date": "2026-11-03",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/sport/2026/nov/03/socceroos-matildas-sue-football-australia-revenue-dispute",
-    "summary": "Socceroos and Matildas sue Football Australia over revenue share dispute",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-03T15:59:23.766Z"
   }
 ];
