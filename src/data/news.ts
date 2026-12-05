@@ -2,6 +2,110 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "c8882c6191a0",
+    "title": "Emma Hayes says 'developing' USWNT ready to rebound after Jamaica shock",
+    "date": "2026-12-05",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
+    "summary": "Emma Hayes says 'developing' USWNT ready to rebound after Jamaica shock",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "93c86fd74482",
+    "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
+    "date": "2026-12-05",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
+    "summary": "One game from Brazil - can Republic of Ireland reach World Cup?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "83bdc73319e3",
+    "title": "Toone's England comeback a show of character",
+    "date": "2026-12-05",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Toone's England comeback a show of character",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "93c86fd74482",
+    "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
+    "date": "2026-12-05",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
+    "summary": "One game from Brazil - can Republic of Ireland reach World Cup?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "ae25fc4b967f",
+    "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+    "date": "2026-12-05",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+    "summary": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "8651c0861dbf",
+    "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+    "date": "2026-12-05",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+    "summary": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "d8c44dd0ab37",
+    "title": "From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford?",
+    "date": "2026-12-04",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50675444/wimborne-town-fa-cup-bradford-man-united",
+    "summary": "From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
+    "id": "06d1e11a1f65",
+    "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
+    "date": "2026-12-04",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
+    "summary": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-05T16:54:29.808Z"
+  },
+  {
     "id": "b8424b2670e0",
     "title": "England unthinkable without 150-cap Bronze",
     "date": "2026-12-04",
@@ -2925,44 +3029,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "cb8539e4e2f0",
-    "title": "Wilson returns as Wales call up uncapped Duncan",
-    "date": "2026-11-04",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwly4ee53mgyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Wilson returns as Wales call up uncapped Duncan",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "543d39524415",
-    "title": "‘She can do what Beckham did’: Océane Hurtré making waves at Birmingham",
-    "date": "2026-11-04",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/04/oceane-hurtre-birmingham-womens-super-league-france",
-    "summary": "‘She can do what Beckham did’: Océane Hurtré making waves at Birmingham",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
-  },
-  {
-    "id": "87766790029e",
-    "title": "Christian Pulisic, Folarin Balogun return to USMNT roster for Nations League",
-    "date": "2026-11-04",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/04/usmnt-roster-nations-league-christian-pulisic",
-    "summary": "Christian Pulisic, Folarin Balogun return to USMNT roster for Nations League",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-04T16:03:14.130Z"
   }
 ];
