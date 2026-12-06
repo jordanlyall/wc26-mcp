@@ -2,6 +2,97 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "c1627cac64e5",
+    "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+    "date": "2026-12-06",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+    "summary": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
+    "id": "c1627cac64e5",
+    "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+    "date": "2026-12-06",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+    "summary": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
+    "id": "da8897ecf1dd",
+    "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+    "date": "2026-12-06",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+    "summary": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
+    "id": "8a8174873c4b",
+    "title": "Wiegman building England 2.0 as World Cup beckons",
+    "date": "2026-12-05",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+    "summary": "Wiegman building England 2.0 as World Cup beckons",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
+    "id": "8a8174873c4b",
+    "title": "Wiegman building England 2.0 as World Cup beckons",
+    "date": "2026-12-05",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+    "summary": "Wiegman building England 2.0 as World Cup beckons",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
+    "id": "08018096f9d6",
+    "title": "'We've grafted for two years, we deserve this' - McCabe",
+    "date": "2026-12-05",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro?at_medium=RSS&at_campaign=rss",
+    "summary": "'We've grafted for two years, we deserve this' - McCabe",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
+    "id": "35475fc1f79d",
+    "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "date": "2026-12-05",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
+    "summary": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-06T16:53:53.570Z"
+  },
+  {
     "id": "c8882c6191a0",
     "title": "Emma Hayes says 'developing' USWNT ready to rebound after Jamaica shock",
     "date": "2026-12-05",
@@ -2899,135 +2990,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "6d679b7b3bf5",
-    "title": "Six tournaments, 11 goals - Ronaldo's World Cup legacy ",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cwr5y0yj716do?at_medium=RSS&at_campaign=rss",
-    "summary": "Six tournaments, 11 goals - Ronaldo's World Cup legacy ",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "3d6c221bf799",
-    "title": "What legacy does Ronaldo leave on international stage?",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pljnrs?at_medium=RSS&at_campaign=rss",
-    "summary": "What legacy does Ronaldo leave on international stage?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "480c1d45f78c",
-    "title": "‘In moments of pain, football comes together’: Spain says goodbye to Jesús de Miguel",
-    "date": "2026-11-05",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/05/jesus-de-miguel-death-tenerife-funeral-football-spain",
-    "summary": "‘In moments of pain, football comes together’: Spain says goodbye to Jesús de Miguel",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "9e1ba5f3444e",
-    "title": "A bitter end for Ronaldo - the icon who transformed Portugal",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckn9rwr2zzpvo?at_medium=RSS&at_campaign=rss",
-    "summary": "A bitter end for Ronaldo - the icon who transformed Portugal",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "bed14bfcffa8",
-    "title": "Who could be the next England debutant and who are the potential recalls?",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw4g1rdn2nl8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Who could be the next England debutant and who are the potential recalls?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "28e74aaf1f65",
-    "title": "A must pick or unreliable? Tuchel's Palmer dilemma",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65yne3912jeo?at_medium=RSS&at_campaign=rss",
-    "summary": "A must pick or unreliable? Tuchel's Palmer dilemma",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "33c885d7f88e",
-    "title": "Scotland's Welsh avoids serious knee injury",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqx29zzrl17no?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland's Welsh avoids serious knee injury",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "85390fe14eb5",
-    "title": "Podcast: Celtic under pressure & injury-hit Hearts head for Europe",
-    "date": "2026-11-05",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pld9qb?at_medium=RSS&at_campaign=rss",
-    "summary": "Podcast: Celtic under pressure & injury-hit Hearts head for Europe",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "c6cbc568d9b9",
-    "title": "Cristiano Ronaldo merely the latest example of a great player who couldn’t let go | Jonathan Wilson",
-    "date": "2026-11-05",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/05/cristiano-ronaldo-retires-international-football-career-portugal",
-    "summary": "Cristiano Ronaldo merely the latest example of a great player who couldn’t let go | Jonathan Wilson",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
-  },
-  {
-    "id": "d42cd36e678a",
-    "title": "Ballon d’Or winner Harry Kane signs new contract with Bayern through to 2029",
-    "date": "2026-11-05",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/05/ballon-dor-winner-harry-kane-signs-new-contract-with-bayern-munich-2029",
-    "summary": "Ballon d’Or winner Harry Kane signs new contract with Bayern through to 2029",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-05T16:17:48.713Z"
   }
 ];
