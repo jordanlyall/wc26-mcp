@@ -2,6 +2,84 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "1cbfa76153ae",
+    "title": "Pochettino criticises Premier League over Yoro injury",
+    "date": "2026-12-07",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+    "summary": "Pochettino criticises Premier League over Yoro injury",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-07T21:33:16.501Z"
+  },
+  {
+    "id": "150eac6ac113",
+    "title": "Wales memories led Coleman to shock Lithuania role",
+    "date": "2026-12-07",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Wales memories led Coleman to shock Lithuania role",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-07T21:33:16.501Z"
+  },
+  {
+    "id": "18e78c2c9dbd",
+    "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+    "date": "2026-12-07",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo?at_medium=RSS&at_campaign=rss",
+    "summary": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-07T21:33:16.501Z"
+  },
+  {
+    "id": "18e78c2c9dbd",
+    "title": "Denmark out for 'revenge' against Scotland - Riemer",
+    "date": "2026-12-07",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo?at_medium=RSS&at_campaign=rss",
+    "summary": "Denmark out for 'revenge' against Scotland - Riemer",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-07T21:33:16.501Z"
+  },
+  {
+    "id": "7f06f73dc612",
+    "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+    "date": "2026-12-07",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+    "summary": "How the Guardian ranked the 100 best female footballers in the world 2026",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-07T21:33:16.501Z"
+  },
+  {
+    "id": "fa02ff5ad6ec",
+    "title": "Cavan Sullivan and Julian Hall highlight MLS-heavy USMNT roster for Jamaica friendly",
+    "date": "2026-12-07",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/07/usmnt-roster-jamaica-friendly-steve-cherundolo",
+    "summary": "Cavan Sullivan and Julian Hall highlight MLS-heavy USMNT roster for Jamaica friendly",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-07T21:33:16.501Z"
+  },
+  {
     "id": "c1627cac64e5",
     "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
     "date": "2026-12-06",
@@ -2860,135 +2938,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "41efcacf871c",
-    "title": "Is Palmer's England career over under Tuchel?",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c9e8ll62rp68o?at_medium=RSS&at_campaign=rss",
-    "summary": "Is Palmer's England career over under Tuchel?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "bcfbfe05aee1",
-    "title": "James out for minimum of five games - Bompastor",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crq5nnqn84zyo?at_medium=RSS&at_campaign=rss",
-    "summary": "James out for minimum of five games - Bompastor",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "bcfbfe05aee1",
-    "title": "James out for minimum of five games - Bompastor",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crq5nnqn84zyo?at_medium=RSS&at_campaign=rss",
-    "summary": "James out for minimum of five games - Bompastor",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "fa19d8b4d6d2",
-    "title": "Bellinghams celebrate ‘beautiful story’ as Jobe joins Jude in Tuchel’s England 2.0",
-    "date": "2026-11-06",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/06/jude-jobe-bellingham-thomas-tuchel-england-croatia-spain-nations-league",
-    "summary": "Bellinghams celebrate ‘beautiful story’ as Jobe joins Jude in Tuchel’s England 2.0",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "1e4c602bfb70",
-    "title": "Thierno Barry double fires Everton to comeback win against Coventry",
-    "date": "2026-11-06",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/06/everton-coventry-premier-league-match-report",
-    "summary": "Thierno Barry double fires Everton to comeback win against Coventry",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "2092de1b832c",
-    "title": "'A beautiful story' as Bellingham brothers called up",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5x2vvjy2rpeo?at_medium=RSS&at_campaign=rss",
-    "summary": "'A beautiful story' as Bellingham brothers called up",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "b9a665b106ac",
-    "title": "Palmer misses too many chances to impress - Tuchel",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c9kgjjdg30r4o?at_medium=RSS&at_campaign=rss",
-    "summary": "Palmer misses too many chances to impress - Tuchel",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "fc58d323c2e9",
-    "title": "Portugal coach 'knew nothing' about Ronaldo retiring",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwzd66r22j68o?at_medium=RSS&at_campaign=rss",
-    "summary": "Portugal coach 'knew nothing' about Ronaldo retiring",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "05a92b045733",
-    "title": "'Putting his doubters in their place' - Rooney lands pundit of year award",
-    "date": "2026-11-06",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck4g1l4nj85zo?at_medium=RSS&at_campaign=rss",
-    "summary": "'Putting his doubters in their place' - Rooney lands pundit of year award",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
-  },
-  {
-    "id": "7a47aa889a91",
-    "title": "Jobe Bellingham ‘deserves’ England call; Baleba injury blow for Manchester United: football news – live",
-    "date": "2026-11-06",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/live/2026/nov/06/england-squad-announced-sunderland-face-jeers-and-fa-cup-first-round-football-news-live",
-    "summary": "Jobe Bellingham ‘deserves’ England call; Baleba injury blow for Manchester United: football news – live",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-06T15:46:56.395Z"
   }
 ];
