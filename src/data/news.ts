@@ -2,6 +2,110 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "53451ca6c128",
+    "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+    "date": "2026-12-08",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+    "summary": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "7dab0a3ae845",
+    "title": "When is the Women's World Cup draw and how does it work?",
+    "date": "2026-12-08",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
+    "summary": "When is the Women's World Cup draw and how does it work?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "7dab0a3ae845",
+    "title": "When is the Women's World Cup draw and how does it work?",
+    "date": "2026-12-08",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
+    "summary": "When is the Women's World Cup draw and how does it work?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "36c5f2896470",
+    "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+    "date": "2026-12-08",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+    "summary": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "7dacc1eb57e9",
+    "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
+    "date": "2026-12-08",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
+    "summary": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "8d4f35f36e48",
+    "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+    "date": "2026-12-08",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
+    "summary": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "37721560e098",
+    "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+    "date": "2026-12-08",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
+    "summary": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
+    "id": "d4882fb51d15",
+    "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+    "date": "2026-12-07",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
+    "summary": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-08T20:07:16.628Z"
+  },
+  {
     "id": "1cbfa76153ae",
     "title": "Pochettino criticises Premier League over Yoro injury",
     "date": "2026-12-07",
@@ -2899,44 +3003,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-08T14:53:17.631Z"
-  },
-  {
-    "id": "f36670c78685",
-    "title": "Scotland lose Welsh and call up Porteous",
-    "date": "2026-11-07",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cxyvrdyzrvgro?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland lose Welsh and call up Porteous",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "f36670c78685",
-    "title": "Scotland lose Welsh and call up Porteous",
-    "date": "2026-11-07",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cxyvrdyzrvgro?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland lose Welsh and call up Porteous",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
-  },
-  {
-    "id": "e61587bd3381",
-    "title": "Chelsea’s Alonso identity still to form in a midfield that remains a problem",
-    "date": "2026-11-07",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/07/chelsea-xabi-alonso-midfield-problem-area",
-    "summary": "Chelsea’s Alonso identity still to form in a midfield that remains a problem",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-07T14:47:01.344Z"
   }
 ];
