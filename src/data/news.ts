@@ -2,6 +2,58 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "6691d4d3b111",
+    "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+    "date": "2026-12-09",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+    "summary": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-09T23:13:22.419Z"
+  },
+  {
+    "id": "1869684b411a",
+    "title": "Wilkinson's assistant coach leaves Wales role",
+    "date": "2026-12-09",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck62p662dz2lo?at_medium=RSS&at_campaign=rss",
+    "summary": "Wilkinson's assistant coach leaves Wales role",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-09T23:13:22.419Z"
+  },
+  {
+    "id": "b9d3988f9f92",
+    "title": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
+    "date": "2026-12-09",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+    "summary": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-09T23:13:22.419Z"
+  },
+  {
+    "id": "52b8c6e3e2a1",
+    "title": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
+    "date": "2026-12-09",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
+    "summary": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-09T23:13:22.419Z"
+  },
+  {
     "id": "53451ca6c128",
     "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
     "date": "2026-12-08",
@@ -2977,31 +3029,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-09T18:31:18.872Z"
-  },
-  {
-    "id": "806524b37dad",
-    "title": "Raya, Pickford and Wales' search for a new keeper",
-    "date": "2026-11-08",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cry8335l96q5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Raya, Pickford and Wales' search for a new keeper",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-08T14:53:17.631Z"
-  },
-  {
-    "id": "86539e1ddac1",
-    "title": "Swiss boss defends Xhaka and Embolo recalls to face Scotland - gossip",
-    "date": "2026-11-08",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckp8g0z49qd8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Swiss boss defends Xhaka and Embolo recalls to face Scotland - gossip",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-08T14:53:17.631Z"
   }
 ];
