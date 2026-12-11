@@ -2,6 +2,110 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "4a51cf1f5951",
+    "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+    "date": "2026-12-10",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+    "summary": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "4180af54c68c",
+    "title": "Six sides discover Women's World Cup play-off fate",
+    "date": "2026-12-10",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
+    "summary": "Six sides discover Women's World Cup play-off fate",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "4180af54c68c",
+    "title": "Six sides discover Women's World Cup play-off fate",
+    "date": "2026-12-10",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
+    "summary": "Six sides discover Women's World Cup play-off fate",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "7a17db4e56c6",
+    "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
+    "date": "2026-12-10",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
+    "summary": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "8fdf4cc71d8f",
+    "title": "Leah Williamson relishing England’s World Cup 2027 trip and backroom boost",
+    "date": "2026-12-10",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
+    "summary": "Leah Williamson relishing England’s World Cup 2027 trip and backroom boost",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "ba2d95c975a3",
+    "title": "NWSL expansion side Atlanta City to hire Bev Yanez as first head coach",
+    "date": "2026-12-10",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach",
+    "summary": "NWSL expansion side Atlanta City to hire Bev Yanez as first head coach",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "ab8779248c80",
+    "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+    "date": "2026-12-10",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+    "summary": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
+    "id": "df3c9436e1df",
+    "title": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
+    "date": "2026-12-10",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
+    "summary": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-11T01:17:08.312Z"
+  },
+  {
     "id": "6691d4d3b111",
     "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
     "date": "2026-12-09",
@@ -2795,239 +2899,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "72a87f1d0a72",
-    "title": "Wales' Johnson says definitely more to come after 50 caps",
-    "date": "2026-11-10",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c58jzj8k08lzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Wales' Johnson says definitely more to come after 50 caps",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "64a72d37fd7f",
-    "title": "Pocognoli to lean on Scotland's 'captain group of five'",
-    "date": "2026-11-10",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmde8e8wjyzgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Pocognoli to lean on Scotland's 'captain group of five'",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "a0c8ebf52f58",
-    "title": "McTominay reveals he had heart ‘shocked’ two days before World Cup opener",
-    "date": "2026-11-10",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/10/mctominay-reveals-heart-treatment-two-days-before-scotlands-world-cup-opener",
-    "summary": "McTominay reveals he had heart ‘shocked’ two days before World Cup opener",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "752d56fcf9a6",
-    "title": "Football Daily | ‘Where the hell is Roy Keane!’ Fifty shades of great football debate",
-    "date": "2026-11-10",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/10/ultimate-shirt-numbers-football-daily-newsletter",
-    "summary": "Football Daily | ‘Where the hell is Roy Keane!’ Fifty shades of great football debate",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "8871f9dc2b5a",
-    "title": "Hill gets first England call-up as Konsa cover",
-    "date": "2026-11-10",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckjrwrggjlryo?at_medium=RSS&at_campaign=rss",
-    "summary": "Hill gets first England call-up as Konsa cover",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "c9f4b2ffbbf5",
-    "title": "Wales call up MK Dons' Collins as Moore withdraws",
-    "date": "2026-11-10",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c62l4l2k0lyro?at_medium=RSS&at_campaign=rss",
-    "summary": "Wales call up MK Dons' Collins as Moore withdraws",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "954c3a2cd6d6",
-    "title": "How Germany's greatest goalscorer is guiding the next generation",
-    "date": "2026-11-10",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmq8nnddpllqo?at_medium=RSS&at_campaign=rss",
-    "summary": "How Germany's greatest goalscorer is guiding the next generation",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "b2b15220c24d",
-    "title": "Managerial 'inconsistency' hurting Ghana - Hughton",
-    "date": "2026-11-10",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwd09pkg2ev9o?at_medium=RSS&at_campaign=rss",
-    "summary": "Managerial 'inconsistency' hurting Ghana - Hughton",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "825b7d4b7902",
-    "title": "Crystal Palace could avoid significant compensation if Pierre Sage rejoins Lens",
-    "date": "2026-11-10",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/10/pierre-sage-crystal-palace-premier-league-lens",
-    "summary": "Crystal Palace could avoid significant compensation if Pierre Sage rejoins Lens",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "906ff94ca6f3",
-    "title": "From W-M to the No 10, shirt numbers tell a story of football’s tactical evolution",
-    "date": "2026-11-10",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/10/shirt-numbers-tell-story-football-tactical-evolution",
-    "summary": "From W-M to the No 10, shirt numbers tell a story of football’s tactical evolution",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "cc04efe59df5",
-    "title": "Football Daily",
-    "date": "2026-11-09",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pm5xwv?at_medium=RSS&at_campaign=rss",
-    "summary": "Football Daily",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "fa2c1ce9c3f3",
-    "title": "'Aberdeen hunt yet another manager after ill-fated Robinson reign'",
-    "date": "2026-11-09",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr0qkq8pnx4ko?at_medium=RSS&at_campaign=rss",
-    "summary": "'Aberdeen hunt yet another manager after ill-fated Robinson reign'",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "f660d042cc5f",
-    "title": "Ben White says he has no complaints at boos from England fans over self-imposed exile",
-    "date": "2026-11-09",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/09/ben-white-england-international-exile-arsenal-thomas-tuchel-squad-nations-league-spain-croatia",
-    "summary": "Ben White says he has no complaints at boos from England fans over self-imposed exile",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "7a5c941a82e1",
-    "title": "Cerebral Josh King plots unusual route into Tuchel’s England plans",
-    "date": "2026-11-09",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/09/cerebral-josh-king-plots-unusual-route-into-tuchels-england-plans",
-    "summary": "Cerebral Josh King plots unusual route into Tuchel’s England plans",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-10T16:15:16.618Z"
-  },
-  {
-    "id": "5792286957a8",
-    "title": "Burn replaces injured Guehi in England squad",
-    "date": "2026-11-09",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyq8x6nx5lo?at_medium=RSS&at_campaign=rss",
-    "summary": "Burn replaces injured Guehi in England squad",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-09T18:31:18.872Z"
-  },
-  {
-    "id": "333c7ad5806b",
-    "title": "Fishlock retires after record-breaking career",
-    "date": "2026-11-09",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq98z8401zz8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Fishlock retires after record-breaking career",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-09T18:31:18.872Z"
-  },
-  {
-    "id": "333c7ad5806b",
-    "title": "Fishlock retires after record-breaking career",
-    "date": "2026-11-09",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq98z8401zz8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Fishlock retires after record-breaking career",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-09T18:31:18.872Z"
-  },
-  {
-    "id": "b93f1bb68ca1",
-    "title": "Football comes together across Spain to honour Jesús de Miguel: ‘We’ve seen how fragile life is’",
-    "date": "2026-11-09",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/09/football-comes-together-spain-honour-jesus-de-miguel-tenerife",
-    "summary": "Football comes together across Spain to honour Jesús de Miguel: ‘We’ve seen how fragile life is’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-09T18:31:18.872Z"
   }
 ];
