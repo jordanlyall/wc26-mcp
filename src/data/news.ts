@@ -2,6 +2,110 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "080453832d9f",
+    "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+    "date": "2026-12-11",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "summary": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "b4ae3562d2dd",
+    "title": "BBC Women's Football Weekly",
+    "date": "2026-12-11",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC Women's Football Weekly",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "d930e8c309d8",
+    "title": "Malta fail in request to switch Scotland date",
+    "date": "2026-12-11",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Malta fail in request to switch Scotland date",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "b4ae3562d2dd",
+    "title": "BBC Women's Football Weekly",
+    "date": "2026-12-11",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC Women's Football Weekly",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "04f3f9faaf24",
+    "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+    "date": "2026-12-11",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+    "summary": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "2060fa707d61",
+    "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
+    "date": "2026-12-11",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
+    "summary": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "b3c31b5a8798",
+    "title": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
+    "date": "2026-12-11",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
+    "summary": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
+    "id": "c664d2887129",
+    "title": "Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "date": "2026-12-11",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/11/ryan-gauld-it-would-be-terrible-to-imagine-vancouver-without-an-mls-team",
+    "summary": "Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T01:17:24.832Z"
+  },
+  {
     "id": "4a51cf1f5951",
     "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
     "date": "2026-12-10",
@@ -2717,187 +2821,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "47ba1b331bbb",
-    "title": "No excuses as Pocognoli seeks first Hampden victory",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6702jxw17pjo?at_medium=RSS&at_campaign=rss",
-    "summary": "No excuses as Pocognoli seeks first Hampden victory",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "63e1e121b2f2",
-    "title": "US withdraw from U-17 World Cup in Qatar due to safety concerns",
-    "date": "2026-11-11",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/11/usa-u-17-world-cup-qatar-withdrawal-middle-east-conflict",
-    "summary": "US withdraw from U-17 World Cup in Qatar due to safety concerns",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "b98fc7f54b88",
-    "title": "Thomas Tuchel keeps laser focus on ‘unfinished business’ with England",
-    "date": "2026-11-11",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/11/thomas-tuchel-unfinished-business-england-euro-2028-nations-league",
-    "summary": "Thomas Tuchel keeps laser focus on ‘unfinished business’ with England",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "a24a177c6f38",
-    "title": "Scotland without captain Weir for World Cup play-off",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnlevgj1zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland without captain Weir for World Cup play-off",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "866d9515c5f1",
-    "title": "Turkey-based Bates replaces Binks in Scotland squad",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c539gkdrn7yeo?at_medium=RSS&at_campaign=rss",
-    "summary": "Turkey-based Bates replaces Binks in Scotland squad",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "d0d3d8d487a8",
-    "title": "Robinson unfazed by Pochettino departure talk",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cm3vgx55kp3ro?at_medium=RSS&at_campaign=rss",
-    "summary": "Robinson unfazed by Pochettino departure talk",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "866d9515c5f1",
-    "title": "Turkey-based Bates replaces Binks in Scotland squad",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c539gkdrn7yeo?at_medium=RSS&at_campaign=rss",
-    "summary": "Turkey-based Bates replaces Binks in Scotland squad",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "a24a177c6f38",
-    "title": "Scotland without captain Weir for World Cup play-off",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnlevgj1zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland without captain Weir for World Cup play-off",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "c9b8bd8f53c8",
-    "title": "You are Scotland boss Pocognoli - what would you do?",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwr7y79jm354o?at_medium=RSS&at_campaign=rss",
-    "summary": "You are Scotland boss Pocognoli - what would you do?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "a24a177c6f38",
-    "title": "Scotland without captain Weir for World Cup play-off",
-    "date": "2026-11-11",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnlevgj1zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland without captain Weir for World Cup play-off",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "be271f7f0cdd",
-    "title": "Manchester United reach framework deal with Pochettino before settling Carrick’s fate",
-    "date": "2026-11-11",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/11/manchester-united-close-mauricio-pochettino-deal-michael-carrick",
-    "summary": "Manchester United reach framework deal with Pochettino before settling Carrick’s fate",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "e32e1128bd3d",
-    "title": "‘An eternal shame’: Bilic and Croatia aim to use 7-0 humbling as fuel against England",
-    "date": "2026-11-11",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/11/slaven-bilic-croatia-7-0-england-nations-league-wembley",
-    "summary": "‘An eternal shame’: Bilic and Croatia aim to use 7-0 humbling as fuel against England",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "c139e537df92",
-    "title": "Which football club has had most international captains in the same team? | The Knowledge",
-    "date": "2026-11-11",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/11/football-club-most-international-captains-same-team-the-knowledge",
-    "summary": "Which football club has had most international captains in the same team? | The Knowledge",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
-  },
-  {
-    "id": "1e2aa344000c",
-    "title": "Bone broth, sweets ban and acupuncture: Harry Kane’s road to record England cap",
-    "date": "2026-11-11",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/11/harry-kane-record-england-cap-bone-broth-sweets-ban-acupuncture",
-    "summary": "Bone broth, sweets ban and acupuncture: Harry Kane’s road to record England cap",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-11T15:57:35.779Z"
   }
 ];
