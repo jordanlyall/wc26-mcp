@@ -2,6 +2,32 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "0f2b8b9f808e",
+    "title": "Lewis-Potter catches the eye in front of Tuchel",
+    "date": "2026-12-12",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Lewis-Potter catches the eye in front of Tuchel",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T23:51:12.278Z"
+  },
+  {
+    "id": "5c417a93ff77",
+    "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+    "date": "2026-12-12",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+    "summary": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-12T23:51:12.278Z"
+  },
+  {
     "id": "080453832d9f",
     "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
     "date": "2026-12-11",
