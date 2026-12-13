@@ -2,6 +2,58 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "ddae1b49c001",
+    "title": "Kane wins BBC Sports Personality of the Year 2026",
+    "date": "2026-12-13",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kane wins BBC Sports Personality of the Year 2026",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-13T23:35:33.641Z"
+  },
+  {
+    "id": "ca04541051cf",
+    "title": "Kane is crowned BBC's Sports Personality of the Year",
+    "date": "2026-12-13",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Kane is crowned BBC's Sports Personality of the Year",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-13T23:35:33.641Z"
+  },
+  {
+    "id": "6e03b5c15eb4",
+    "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+    "date": "2026-12-13",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+    "summary": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-13T23:35:33.641Z"
+  },
+  {
+    "id": "5f094b1e47a3",
+    "title": "Harry Kane named BBC Sports Personality of the Year 2026",
+    "date": "2026-12-13",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty",
+    "summary": "Harry Kane named BBC Sports Personality of the Year 2026",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-13T23:35:33.641Z"
+  },
+  {
     "id": "0f2b8b9f808e",
     "title": "Lewis-Potter catches the eye in front of Tuchel",
     "date": "2026-12-12",
@@ -2652,200 +2704,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "3c1e326d88b0",
-    "title": "Quiz: Name England men's all-time leading appearance makers",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmlylv1xl9qgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Quiz: Name England men's all-time leading appearance makers",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "8ba48342ba44",
-    "title": "Football Daily",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pmqwrn?at_medium=RSS&at_campaign=rss",
-    "summary": "Football Daily",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "0a93a6ac04df",
-    "title": "Morgan Rogers says ‘it’s a lie’ that Cole Palmer does not want to play for England",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/morgan-rogers-says-its-a-lie-that-cole-palmer-does-not-want-to-play-for-england",
-    "summary": "Morgan Rogers says ‘it’s a lie’ that Cole Palmer does not want to play for England",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "605c7ffdaf05",
-    "title": "Nations League: Italy roar back to beat France despite Donnarumma’s early howler",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/nations-league-italy-france-spain-czechia",
-    "summary": "Nations League: Italy roar back to beat France despite Donnarumma’s early howler",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "f7931b105e17",
-    "title": "Robertson pays tribute to Dalglish as he matches Scotland cap record",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/robertson-pays-tribute-to-dalglish-as-he-matches-scotland-cap-record",
-    "summary": "Robertson pays tribute to Dalglish as he matches Scotland cap record",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "200aa0439498",
-    "title": "Football Daily | ‘The club would like to thank …’: Manchester United dust off the heartfelt exit message",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/football-daily-manchester-united-michael-carrick",
-    "summary": "Football Daily | ‘The club would like to thank …’: Manchester United dust off the heartfelt exit message",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "6a49acea003f",
-    "title": "How will the USMNT replace Mauricio Pochettino? There’s no clear answer",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/mauricio-pochettino-replacements-usmnt-manchester-united",
-    "summary": "How will the USMNT replace Mauricio Pochettino? There’s no clear answer",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "364c6961b200",
-    "title": "Kane's top 10 England moments - which was your favourite?",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64g12w5zpjpo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kane's top 10 England moments - which was your favourite?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "2d01f048092b",
-    "title": "Robertson set to make history but his hero Dalglish will always be King ",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cxe89dq16dp2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Robertson set to make history but his hero Dalglish will always be King ",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "aac7eb583546",
-    "title": "'Unfinished business' - Tuchel committed to England",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqg7l9x9jnzko?at_medium=RSS&at_campaign=rss",
-    "summary": "'Unfinished business' - Tuchel committed to England",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "1e55ec9c17d5",
-    "title": "Spain boss denies Lamine Yamal gets 'special privileges'",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm0qjekqzwp0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Spain boss denies Lamine Yamal gets 'special privileges'",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "2d01f048092b",
-    "title": "Robertson set to make history but his hero Dalglish will always be King ",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cxe89dq16dp2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Robertson set to make history but his hero Dalglish will always be King ",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "9c924a4a9b9d",
-    "title": "Podcast: What kind of boss do Aberdeen need & have Hibs turned a corner?",
-    "date": "2026-11-12",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pmk9cf?at_medium=RSS&at_campaign=rss",
-    "summary": "Podcast: What kind of boss do Aberdeen need & have Hibs turned a corner?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "c4d9aa2a1dd3",
-    "title": "‘Pregnancy does not mean game over’: meet the footballers challenging the myths | Moving the Goalposts",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/pregnancy-womens-football-moving-the-goalposts-newsletter",
-    "summary": "‘Pregnancy does not mean game over’: meet the footballers challenging the myths | Moving the Goalposts",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
-  },
-  {
-    "id": "ac5b36a95668",
-    "title": "Archive, 1990: Peter Shilton wins 125th cap making him England’s record appearance holder",
-    "date": "2026-11-12",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/12/archive-1990-peter-shilton-wins-125th-cap-making-him-englands-record-appearance-holder",
-    "summary": "Archive, 1990: Peter Shilton wins 125th cap making him England’s record appearance holder",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-12T16:40:38.187Z"
   }
 ];
