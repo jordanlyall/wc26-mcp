@@ -2,6 +2,110 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "cbfcfd4420cf",
+    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "date": "2026-12-14",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+    "summary": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "283296b66b06",
+    "title": "The English coaches set to battle the Lionesses in Brazil",
+    "date": "2026-12-14",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
+    "summary": "The English coaches set to battle the Lionesses in Brazil",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "cbfcfd4420cf",
+    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "date": "2026-12-14",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+    "summary": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "283296b66b06",
+    "title": "The English coaches set to battle the Lionesses in Brazil",
+    "date": "2026-12-14",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
+    "summary": "The English coaches set to battle the Lionesses in Brazil",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "cbfcfd4420cf",
+    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "date": "2026-12-14",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+    "summary": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "883d7c24e094",
+    "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
+    "date": "2026-12-14",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
+    "summary": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "797bc46ea5ce",
+    "title": "Premier League: 10 talking points from the weekend’s action",
+    "date": "2026-12-14",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
+    "summary": "Premier League: 10 talking points from the weekend’s action",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
+    "id": "559c62a8c28a",
+    "title": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
+    "date": "2026-12-14",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
+    "summary": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-15T04:43:19.723Z"
+  },
+  {
     "id": "ddae1b49c001",
     "title": "Kane wins BBC Sports Personality of the Year 2026",
     "date": "2026-12-13",
@@ -2444,265 +2548,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "0b140a381eca",
-    "title": "Spain test will reveal if Tuchel and England have learned World Cup lessons",
-    "date": "2026-11-14",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9l3e313zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Spain test will reveal if Tuchel and England have learned World Cup lessons",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "c94d71f003ef",
-    "title": "'No racism in Spain' – De la Fuente message for Tuchel",
-    "date": "2026-11-14",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c893r74ryy3qo?at_medium=RSS&at_campaign=rss",
-    "summary": "'No racism in Spain' – De la Fuente message for Tuchel",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "c6773d86f967",
-    "title": "Declan Rice accepts he had an ‘average World Cup’ as England gear up for Spain showdown",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/declan-rice-england-spain-nations-league-world-cup-thomas-tuchel",
-    "summary": "Declan Rice accepts he had an ‘average World Cup’ as England gear up for Spain showdown",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "fc35648b9377",
-    "title": "De la Fuente adamant there is no racism in Spain despite England reminder to players",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/luis-de-la-fuente-spain-england-racism-thomas-tuchel-natiions-league",
-    "summary": "De la Fuente adamant there is no racism in Spain despite England reminder to players",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "e8e7d7440e7d",
-    "title": "Nations League roundup: Portugal mauled by Denmark as Norway sink Wales",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/clinical-norway-dent-wales-nations-league-top-tier-hopes-with-victory-in-oslo",
-    "summary": "Nations League roundup: Portugal mauled by Denmark as Norway sink Wales",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "99c634bd9261",
-    "title": "Portugal immortalise Cristiano Ronaldo’s No 7 shirt in tribute to national legend",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/portugal-immortalise-cristiano-ronaldos-no-7-shirt-in-tribute-to-national-legend",
-    "summary": "Portugal immortalise Cristiano Ronaldo’s No 7 shirt in tribute to national legend",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "f2eb3b3ea554",
-    "title": "Tuchel to remind England of anti-racism protocols before Spain game",
-    "date": "2026-11-14",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c60mdzn2dk1eo?at_medium=RSS&at_campaign=rss",
-    "summary": "Tuchel to remind England of anti-racism protocols before Spain game",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "fdd5f5ffd468",
-    "title": "De la Fuente feels the strain as Lamine Yamal club v country debate rages in Spain",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/lamine-yamal-luis-de-la-fuente-spain-england-club-country",
-    "summary": "De la Fuente feels the strain as Lamine Yamal club v country debate rages in Spain",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "731faf0b60d8",
-    "title": "Mauricio Pochettino asked the US to believe in his project. Did he believe in it himself?",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/mauricio-pochettino-usmnt-legacy-belief",
-    "summary": "Mauricio Pochettino asked the US to believe in his project. Did he believe in it himself?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "a8d1f3c64208",
-    "title": "Raphinha sees red as Brazil stunned by Japan while Argentina’s post-Messi era starts with defeat",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/brazil-argentina-japan-uruguay-wales-norway-portugal-denmark",
-    "summary": "Raphinha sees red as Brazil stunned by Japan while Argentina’s post-Messi era starts with defeat",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "8346af480451",
-    "title": "Portugal did the extraordinary with Cristiano Ronaldo. Can they do it without him?",
-    "date": "2026-11-14",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/14/portugal-cristiano-ronaldo-football-memories-future",
-    "summary": "Portugal did the extraordinary with Cristiano Ronaldo. Can they do it without him?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "0a0481d71a8f",
-    "title": "Salah scores twice as Egypt and Nigeria win Afcon 2027 qualifiers",
-    "date": "2026-11-13",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw1md9jx2r3po?at_medium=RSS&at_campaign=rss",
-    "summary": "Salah scores twice as Egypt and Nigeria win Afcon 2027 qualifiers",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "e6bda8920ed1",
-    "title": "John McGinn double saves Scotland’s blushes against North Macedonia",
-    "date": "2026-11-13",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/13/scotland-north-macedonia-nations-league-match-report",
-    "summary": "John McGinn double saves Scotland’s blushes against North Macedonia",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "c8b5f698f02e",
-    "title": "‘No one is unbeatable’: Tuchel eager for England to impose style on Spain",
-    "date": "2026-11-13",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/13/no-one-is-unbeatable-tuchel-eager-for-england-to-impose-style-on-spain",
-    "summary": "‘No one is unbeatable’: Tuchel eager for England to impose style on Spain",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "eee6c007e051",
-    "title": "Football Daily | Taking a brief minute to remember Pierre Sage’s impact at Crystal Palace",
-    "date": "2026-11-13",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/13/pierre-sage-crystal-palace-football-daily-newsletter",
-    "summary": "Football Daily | Taking a brief minute to remember Pierre Sage’s impact at Crystal Palace",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-14T14:53:13.005Z"
-  },
-  {
-    "id": "6026eddae764",
-    "title": "Beckham to be inducted into US Soccer Hall of Fame",
-    "date": "2026-11-13",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmx295q05l7eo?at_medium=RSS&at_campaign=rss",
-    "summary": "Beckham to be inducted into US Soccer Hall of Fame",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "a45012cf37ca",
-    "title": "Hayen on shortlist for Aberdeen job - gossip",
-    "date": "2026-11-13",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmglrknl3j5no?at_medium=RSS&at_campaign=rss",
-    "summary": "Hayen on shortlist for Aberdeen job - gossip",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "5ec51858f43e",
-    "title": "Tearful Pochettino says leaving USA for Manchester United ‘most difficult decision’ of career: football – live",
-    "date": "2026-11-13",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/live/2026/nov/13/mauricio-pochettino-manchester-united-head-coach-football-live",
-    "summary": "Tearful Pochettino says leaving USA for Manchester United ‘most difficult decision’ of career: football – live",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "921c15bd836f",
-    "title": "It’s Happy Harry Kane day as England’s finest seizes his moment in style | Barney Ronay",
-    "date": "2026-11-13",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/13/happy-harry-kane-day-englands-finest-seizes-his-moment-croatia-nations-league",
-    "summary": "It’s Happy Harry Kane day as England’s finest seizes his moment in style | Barney Ronay",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
-  },
-  {
-    "id": "776a5354821e",
-    "title": "Mauricio Pochettino to Manchester United and record breaker Kane | Football Weekly video",
-    "date": "2026-11-13",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/video/2026/nov/13/mauricio-pochettino-to-manchester-united-and-record-breaker-kane-football-weekly-video",
-    "summary": "Mauricio Pochettino to Manchester United and record breaker Kane | Football Weekly video",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-13T15:59:19.272Z"
   }
 ];
