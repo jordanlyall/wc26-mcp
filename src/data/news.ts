@@ -2,6 +2,32 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "23705f9a13fa",
+    "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "date": "2026-12-15",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/15/ange-postecoglou-al-nassr-saudi-pro-league",
+    "summary": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-16T03:33:53.626Z"
+  },
+  {
+    "id": "237c5b3dfcc6",
+    "title": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
+    "date": "2026-12-14",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
+    "summary": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-16T03:33:53.626Z"
+  },
+  {
     "id": "cbfcfd4420cf",
     "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
     "date": "2026-12-14",
@@ -2457,96 +2483,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "18dcdfa3f25a",
-    "title": "Why 'inspiring' Van Gaal influences Scotland head coach Pocognoli",
-    "date": "2026-11-15",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdl14dzx8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Why 'inspiring' Van Gaal influences Scotland head coach Pocognoli",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "18dcdfa3f25a",
-    "title": "Why 'inspiring' Van Gaal influences Scotland head coach Pocognoli",
-    "date": "2026-11-15",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdl14dzx8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Why 'inspiring' Van Gaal influences Scotland head coach Pocognoli",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "ae6470690943",
-    "title": "Three Lions’ win over Spain comes in two acts: the first superb, the second heroic | Sid Lowe",
-    "date": "2026-11-15",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/15/england-superb-heroic-spain-nations-league",
-    "summary": "Three Lions’ win over Spain comes in two acts: the first superb, the second heroic | Sid Lowe",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "64cf291aafa5",
-    "title": "Red Brawl New York: Fighting and six red cards mar ‘friendly’ v Club América",
-    "date": "2026-11-15",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/15/red-bulls-club-america-brawl-friendly",
-    "summary": "Red Brawl New York: Fighting and six red cards mar ‘friendly’ v Club América",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "29173b1fc372",
-    "title": "Branthwaite, Garner and King omitted for Spain game",
-    "date": "2026-11-15",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn7014x76o?at_medium=RSS&at_campaign=rss",
-    "summary": "Branthwaite, Garner and King omitted for Spain game",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "2e6143296c7d",
-    "title": "Record-breaking Andy Robertson is Scotland’s finest captain",
-    "date": "2026-11-15",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/15/record-breaking-andy-robertson-is-scotlands-finest-captain",
-    "summary": "Record-breaking Andy Robertson is Scotland’s finest captain",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
-  },
-  {
-    "id": "855aadf6321e",
-    "title": "Terry Butcher: ‘I’ve learned to live with the Hand of God goal better’",
-    "date": "2026-11-15",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/15/terry-butcher-ive-learned-to-live-with-the-hand-of-god-goal-better",
-    "summary": "Terry Butcher: ‘I’ve learned to live with the Hand of God goal better’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-15T15:29:09.701Z"
   }
 ];
