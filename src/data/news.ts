@@ -2,6 +2,84 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "2c21c08009a4",
+    "title": "England's World Cup group stage TV picks revealed",
+    "date": "2026-12-17",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+    "summary": "England's World Cup group stage TV picks revealed",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-17T14:57:08.901Z"
+  },
+  {
+    "id": "bdcfdbf15a14",
+    "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "date": "2026-12-17",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-17T14:57:08.901Z"
+  },
+  {
+    "id": "e181ac4b8c4a",
+    "title": "Le Tissier dreaming of World Cup with England",
+    "date": "2026-12-17",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+    "summary": "Le Tissier dreaming of World Cup with England",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-17T14:57:08.901Z"
+  },
+  {
+    "id": "bdcfdbf15a14",
+    "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "date": "2026-12-17",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-17T14:57:08.901Z"
+  },
+  {
+    "id": "2c21c08009a4",
+    "title": "England's World Cup group stage TV picks revealed",
+    "date": "2026-12-17",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+    "summary": "England's World Cup group stage TV picks revealed",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-17T14:57:08.901Z"
+  },
+  {
+    "id": "e181ac4b8c4a",
+    "title": "Le Tissier dreaming of World Cup with England",
+    "date": "2026-12-17",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+    "summary": "Le Tissier dreaming of World Cup with England",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-17T14:57:08.901Z"
+  },
+  {
     "id": "23705f9a13fa",
     "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
     "date": "2026-12-15",
@@ -2249,239 +2327,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "1180d7c42b18",
-    "title": "Spain in pain as historic run ends but De la Fuente feels best is yet to come",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/16/luis-de-la-fuente-spain-england-nations-league",
-    "summary": "Spain in pain as historic run ends but De la Fuente feels best is yet to come",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "11b5caf42d82",
-    "title": "Pocognoli wants patience, but Scotland 'don't have time' - Robertson",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwnv432qy0l1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Pocognoli wants patience, but Scotland 'don't have time' - Robertson",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "050351e31be9",
-    "title": "Portugal boss responds to criticism from Ronaldo's mum",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck87984g3x1po?at_medium=RSS&at_campaign=rss",
-    "summary": "Portugal boss responds to criticism from Ronaldo's mum",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "11b5caf42d82",
-    "title": "Pocognoli wants patience, but Scotland 'don't have time' - Robertson",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwnv432qy0l1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Pocognoli wants patience, but Scotland 'don't have time' - Robertson",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "6e796c27a1de",
-    "title": "Tuchel and England must learn lessons of history, Seville and Southgateism | Barney Ronay",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/16/thomas-tuchel-england-must-learn-lessons-history-seville-gareth-southgate",
-    "summary": "Tuchel and England must learn lessons of history, Seville and Southgateism | Barney Ronay",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "4e17114ed4cf",
-    "title": "Switzerland roll over sorry Scotland to increase the pressure on Pocognoli",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/16/switzerland-scotland-nations-league-match-report",
-    "summary": "Switzerland roll over sorry Scotland to increase the pressure on Pocognoli",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "94f5e65df4da",
-    "title": "Klopp says Infantino worse than Blatter",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gr2k41dxo?at_medium=RSS&at_campaign=rss",
-    "summary": "Klopp says Infantino worse than Blatter",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "01353b89433e",
-    "title": "Cap fits as Robertson poised to take King Kenny's crown",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjp3v5r9enp1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Cap fits as Robertson poised to take King Kenny's crown",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "3a696b774990",
-    "title": "Belgium's Lukaku retires from internationals",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwlymxr0ge8zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Belgium's Lukaku retires from internationals",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "51c652ead6fc",
-    "title": "Is Scotland's system limiting Gannon-Doak's threat?",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnpvdld40o?at_medium=RSS&at_campaign=rss",
-    "summary": "Is Scotland's system limiting Gannon-Doak's threat?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "01353b89433e",
-    "title": "Robertson to cap it all as he takes King Kenny's crown",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjp3v5r9enp1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Robertson to cap it all as he takes King Kenny's crown",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "51c652ead6fc",
-    "title": "What do Scotland do about 'scunnered' Gannon-Doak?",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnpvdld40o?at_medium=RSS&at_campaign=rss",
-    "summary": "What do Scotland do about 'scunnered' Gannon-Doak?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "9402db969d6c",
-    "title": "McAteer 'intelligence' earns praise from Ipswich boss",
-    "date": "2026-11-16",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmrlg3dgyp50o?at_medium=RSS&at_campaign=rss",
-    "summary": "McAteer 'intelligence' earns praise from Ipswich boss",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "ac0a03442e3f",
-    "title": "Football Daily | England’s Nations League triumph in Spain sparks familiar rush to glory",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/16/england-spain-nations-league-victory-football-daily-newsletter",
-    "summary": "Football Daily | England’s Nations League triumph in Spain sparks familiar rush to glory",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "57266bb7fbd1",
-    "title": "A long wait, some magic and that smile: Ronaldinho savours Ravenna debut at 46",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/16/ronaldinho-ravenna-debut-serie-c-report",
-    "summary": "A long wait, some magic and that smile: Ronaldinho savours Ravenna debut at 46",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "5443028496e1",
-    "title": "Beckham firm sues after fragrance found for sale in discount store",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/16/david-beckham-fragrance-sale-poundland-bargain-bin-gas-station",
-    "summary": "Beckham firm sues after fragrance found for sale in discount store",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "a6c48fef846f",
-    "title": "Do good club managers necessarily make good international managers? | Jonathan Wilson",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/global/2026/nov/16/mauricio-pochettino-usmnt-replacement-coach",
-    "summary": "Do good club managers necessarily make good international managers? | Jonathan Wilson",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
-  },
-  {
-    "id": "ebcd3015203a",
-    "title": "Familiarity of Doha drives home just how far Socceroos have come in recent years",
-    "date": "2026-11-16",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/blog/2026/nov/16/doha-socceroos-return-stronger-after-asian-cup-heartbreak",
-    "summary": "Familiarity of Doha drives home just how far Socceroos have come in recent years",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-16T18:08:44.176Z"
   }
 ];
