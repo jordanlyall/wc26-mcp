@@ -2,6 +2,97 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "5cf383b44a94",
+    "title": "Marseille to play Europa League home games in empty stadium; Endrick seeks Madrid exit; WCL draw: football – live",
+    "date": "2026-12-18",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+    "summary": "Marseille to play Europa League home games in empty stadium; Endrick seeks Madrid exit; WCL draw: football – live",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
+    "id": "6c0339bbe594",
+    "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+    "date": "2026-12-18",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
+    "summary": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
+    "id": "f80e77757bb4",
+    "title": "Paul Ince charged with assaulting a police officer and motoring offences",
+    "date": "2026-12-17",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
+    "summary": "Paul Ince charged with assaulting a police officer and motoring offences",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
+    "id": "321feb85d1ab",
+    "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+    "date": "2026-12-17",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview",
+    "summary": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
+    "id": "41d7bc1fae1c",
+    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+    "date": "2026-12-17",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+    "summary": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
+    "id": "012bfde4aaba",
+    "title": "Police called after masked man invades Bayern Munich’s training ground",
+    "date": "2026-12-17",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+    "summary": "Police called after masked man invades Bayern Munich’s training ground",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
+    "id": "c7a813dca446",
+    "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
+    "date": "2026-12-17",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
+    "summary": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-18T14:48:51.572Z"
+  },
+  {
     "id": "2c21c08009a4",
     "title": "England's World Cup group stage TV picks revealed",
     "date": "2026-12-17",
@@ -2119,213 +2210,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "fda4b91e464d",
-    "title": "Thomas Frank’s to-do list: lift mood, fix defence and fire up Sarr and Mateta",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/thomas-frank-crystal-palace-pierre-sage-sacked-steve-parish",
-    "summary": "Thomas Frank’s to-do list: lift mood, fix defence and fire up Sarr and Mateta",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "4a2ce0accfaf",
-    "title": "Senegal and Morocco lead Afcon qualifiers but Tunisia protest",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5evrgrvw1ezo?at_medium=RSS&at_campaign=rss",
-    "summary": "Senegal and Morocco lead Afcon qualifiers but Tunisia protest",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "3a90dc9968a3",
-    "title": "Portugal’s new No 7 Forbs channels Ronaldo for winner as Wales are denied",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/wales-portugal-nations-league-match-report",
-    "summary": "Portugal’s new No 7 Forbs channels Ronaldo for winner as Wales are denied",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "8d10819761e9",
-    "title": "Echoes of Azteca but not like Argentina: fearless England start afresh in Madrid",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/azteca-argentina-fearless-england-start-afresh-spain",
-    "summary": "Echoes of Azteca but not like Argentina: fearless England start afresh in Madrid",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "04021903a7e7",
-    "title": "London City's Goodwin gets first England call-up",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr9d7pw90x14o?at_medium=RSS&at_campaign=rss",
-    "summary": "London City's Goodwin gets first England call-up",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "df70117b6dad",
-    "title": "Romario demands Ancelotti sacking as war of words continues",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c63rgq02pz9qo?at_medium=RSS&at_campaign=rss",
-    "summary": "Romario demands Ancelotti sacking as war of words continues",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "904db3bad01c",
-    "title": "Pochettino says he would tell Guardiola to take USA job",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crgj36e6ee5yo?at_medium=RSS&at_campaign=rss",
-    "summary": "Pochettino says he would tell Guardiola to take USA job",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "4935e0be204c",
-    "title": "Are Scotland still too reliant on 'old guard'?",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6zxvd1p4pr0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Are Scotland still too reliant on 'old guard'?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "4935e0be204c",
-    "title": "Are Scotland still too reliant on 'old guard'?",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6zxvd1p4pr0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Are Scotland still too reliant on 'old guard'?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "04021903a7e7",
-    "title": "London City's Goodwin gets first England call-up",
-    "date": "2026-11-17",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr9d7pw90x14o?at_medium=RSS&at_campaign=rss",
-    "summary": "London City's Goodwin gets first England call-up",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "e9f2ad947513",
-    "title": "Peter Storey, Arsenal Double winner and England international, dies aged 81",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/peter-storey-arsenal-england-dies-aged-81",
-    "summary": "Peter Storey, Arsenal Double winner and England international, dies aged 81",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "c5c05575de40",
-    "title": "Pocognoli’s aspiration for how Scotland must play is in danger of becoming unworkable",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/sebastien-pocognoli-scotland-nations-league-switzerland",
-    "summary": "Pocognoli’s aspiration for how Scotland must play is in danger of becoming unworkable",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "5e7559b8efc0",
-    "title": "Football Daily | Jürgen Klopp hard-launches his Germany rebuilding project in style",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/jurgen-klopp-germany-project-football-daily-newsletter",
-    "summary": "Football Daily | Jürgen Klopp hard-launches his Germany rebuilding project in style",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "eba4bf33b159",
-    "title": "Wiegman cites young talent as key to new England deal after calling up Goodwin",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/sarina-wiegman-england-young-talent-contract-isobel-goodwin-squad",
-    "summary": "Wiegman cites young talent as key to new England deal after calling up Goodwin",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "f06ce0966b4e",
-    "title": "Janine van Wyk: ‘Our rooms were empty … no mattresses, no lightbulbs and not a drop of water’",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/janine-van-wyck-south-africa-wafcon-book-extract-moving-the-goalposts-newsletter",
-    "summary": "Janine van Wyk: ‘Our rooms were empty … no mattresses, no lightbulbs and not a drop of water’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
-  },
-  {
-    "id": "2625f0c2ddc9",
-    "title": "Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player",
-    "date": "2026-11-17",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/17/declan-rice-new-arsenal-contract-jurrien-timber",
-    "summary": "Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-17T17:28:46.039Z"
   }
 ];
