@@ -2,6 +2,84 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "be2c674ab3fc",
+    "title": "Muller and Gauld help Vancouver win first MLS Cup",
+    "date": "2026-12-19",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+    "summary": "Muller and Gauld help Vancouver win first MLS Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-19T13:55:58.597Z"
+  },
+  {
+    "id": "be2c674ab3fc",
+    "title": "Gauld captains Whitecaps to first MLS Cup victory",
+    "date": "2026-12-19",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+    "summary": "Gauld captains Whitecaps to first MLS Cup victory",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-19T13:55:58.597Z"
+  },
+  {
+    "id": "083342b57331",
+    "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+    "date": "2026-12-19",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+    "summary": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-19T13:55:58.597Z"
+  },
+  {
+    "id": "0cc181b616a7",
+    "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+    "date": "2026-12-19",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+    "summary": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-19T13:55:58.597Z"
+  },
+  {
+    "id": "03c93775a274",
+    "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+    "date": "2026-12-18",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
+    "summary": "USMNT in final stages of hiring Roberto Martínez as next coach",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-19T13:55:58.597Z"
+  },
+  {
+    "id": "9f24bfa5c00d",
+    "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "date": "2026-12-18",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+    "summary": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-19T13:55:58.597Z"
+  },
+  {
     "id": "5cf383b44a94",
     "title": "Marseille to play Europa League home games in empty stadium; Endrick seeks Madrid exit; WCL draw: football – live",
     "date": "2026-12-18",
@@ -2028,187 +2106,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "9921206648b5",
-    "title": "Rooney revelations important - Bradford boss Duff",
-    "date": "2026-11-18",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cvrlgke13e9go?at_medium=RSS&at_campaign=rss",
-    "summary": "Rooney revelations important - Bradford boss Duff",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "9010d14ca704",
-    "title": "Emma Hayes to assist in US Soccer hiring process for next USMNT coach",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/emma-hayes-usmnt-head-coach-hiring-process",
-    "summary": "Emma Hayes to assist in US Soccer hiring process for next USMNT coach",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "2012da48d4cf",
-    "title": "‘An honour’: Pochettino up for challenge of leading Manchester United revival",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/mauricio-pochettino-arrives-manchester-united-head-coach-premier-league",
-    "summary": "‘An honour’: Pochettino up for challenge of leading Manchester United revival",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "46c3ef9f1190",
-    "title": "Mauricio Pochettino’s USMNT time will be remembered fondly, but it wasn’t transformational",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/pochettino-usmnt-manchester-united",
-    "summary": "Mauricio Pochettino’s USMNT time will be remembered fondly, but it wasn’t transformational",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "e7ab6c60b6a9",
-    "title": "Sam Coffey returns to USWNT roster for World Cup qualifying",
-    "date": "2026-11-18",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/story/_/id/50520685/sam-coffey-returns-uswnt-roster-world-cup-qualifying",
-    "summary": "Sam Coffey returns to USWNT roster for World Cup qualifying",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "f925f881ca75",
-    "title": "Pochettino gets a fitting, emotional send-off from USMNT",
-    "date": "2026-11-18",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/story/_/id/50516323/mauricio-pochettino-emotional-send-usmnt-manchester-united",
-    "summary": "Pochettino gets a fitting, emotional send-off from USMNT",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "e650f468a98b",
-    "title": "Why the USMNT doesn't need a Guardiola-tier manager after Pochettino",
-    "date": "2026-11-18",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/story/_/id/50502389/usmnt-pep-guardiola-mauricio-pochettino-manchester-city",
-    "summary": "Why the USMNT doesn't need a Guardiola-tier manager after Pochettino",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "d651e46a75b8",
-    "title": "Who should be the USMNT's coaching candidates to succeed Pochettino?",
-    "date": "2026-11-18",
-    "source": "ESPN",
-    "url": "https://www.espn.com/soccer/story/_/id/50464388/usmnt-coaching-candidates-replace-mauricio-pochettino",
-    "summary": "Who should be the USMNT's coaching candidates to succeed Pochettino?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "9d17f58cd4dc",
-    "title": "Record crowds, legends - Bordeaux bid to escape amateur game",
-    "date": "2026-11-18",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c63rgqrz9jgqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Record crowds, legends - Bordeaux bid to escape amateur game",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "0f8d22e75710",
-    "title": "Pressley calls for national centre to enhance Scottish game",
-    "date": "2026-11-18",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg28v270yzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Pressley calls for national centre to enhance Scottish game",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "98f7e85f6bb4",
-    "title": "Football Daily | From Cincinnati to Manchester: Pochettino in a hurry to paint town red",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/cincinnati-manchester-united-pochettino-football-daily-newsletter",
-    "summary": "Football Daily | From Cincinnati to Manchester: Pochettino in a hurry to paint town red",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "b25b513e4b9a",
-    "title": "Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/biggest-leaps-across-fifa-football-rankings-the-knowledge",
-    "summary": "Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "fd035a4b0fd0",
-    "title": "Jack Grealish recalls a golden age of mavericks – but football has moved on",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/jack-grealish-recalls-a-golden-age-of-mavericks-but-football-has-moved-on",
-    "summary": "Jack Grealish recalls a golden age of mavericks – but football has moved on",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
-  },
-  {
-    "id": "a2e7a112d54e",
-    "title": "USWNT squad: Emma Hayes names veteran group for Concacaf championship and World Cup qualifier",
-    "date": "2026-11-18",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/18/uswnt-squad-concacaf-w-championship-world-cup-qualifier",
-    "summary": "USWNT squad: Emma Hayes names veteran group for Concacaf championship and World Cup qualifier",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-18T17:02:54.592Z"
   }
 ];
