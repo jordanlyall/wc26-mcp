@@ -2,6 +2,71 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "013281309ad1",
+    "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
+    "date": "2026-12-20",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+    "summary": "How the Guardian ranked the 100 best male footballers in the world 2026",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-20T14:10:41.471Z"
+  },
+  {
+    "id": "88328029e4eb",
+    "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+    "date": "2026-12-19",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+    "summary": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-20T14:10:41.471Z"
+  },
+  {
+    "id": "bf98e4911479",
+    "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+    "date": "2026-12-19",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+    "summary": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-20T14:10:41.471Z"
+  },
+  {
+    "id": "d6d23e80fec7",
+    "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+    "date": "2026-12-19",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+    "summary": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-20T14:10:41.471Z"
+  },
+  {
+    "id": "4b0e06ff2e55",
+    "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+    "date": "2026-12-19",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+    "summary": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-20T14:10:41.471Z"
+  },
+  {
     "id": "be2c674ab3fc",
     "title": "Muller and Gauld help Vancouver win first MLS Cup",
     "date": "2026-12-19",
@@ -2028,83 +2093,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-20T16:49:37.776Z"
-  },
-  {
-    "id": "3ecaa035d51c",
-    "title": "Summer signings join Lionel Messi among MLS’s top earners: Takeaways from the league’s salary release",
-    "date": "2026-11-19",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/19/mls-salary-release-lionel-messi-spent-per-point",
-    "summary": "Summer signings join Lionel Messi among MLS’s top earners: Takeaways from the league’s salary release",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-20T16:49:37.776Z"
-  },
-  {
-    "id": "a76e34e58ddb",
-    "title": "Five return for Wales' World Cup play-off final",
-    "date": "2026-11-19",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c620535y8zpjo?at_medium=RSS&at_campaign=rss",
-    "summary": "Five return for Wales' World Cup play-off final",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "a76e34e58ddb",
-    "title": "Five return for Wales' World Cup play-off final",
-    "date": "2026-11-19",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c620535y8zpjo?at_medium=RSS&at_campaign=rss",
-    "summary": "Five return for Wales' World Cup play-off final",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "5a90bacaacd9",
-    "title": "Gonzalo García: ‘I love Craven Cottage – the fans can reach out and touch you’",
-    "date": "2026-11-19",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/19/gonzalo-garcia-fulham-spain-premier-leaue-interview",
-    "summary": "Gonzalo García: ‘I love Craven Cottage – the fans can reach out and touch you’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "4005ee6370eb",
-    "title": "Inside women’s football’s difficult rise in Syria: ‘A joy that everyone in the country needed’",
-    "date": "2026-11-19",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/19/syria-womens-football",
-    "summary": "Inside women’s football’s difficult rise in Syria: ‘A joy that everyone in the country needed’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
-  },
-  {
-    "id": "6bb471369cce",
-    "title": "Scotland smashed by the Swiss and Mauricio Pochettino takes charge | Football Weekly – video",
-    "date": "2026-11-19",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/video/2026/nov/19/scotland-smashed-by-the-swiss-and-mauricio-pochettino-takes-charge-football-weekly-video",
-    "summary": "Scotland smashed by the Swiss and Mauricio Pochettino takes charge | Football Weekly – video",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-19T17:11:12.242Z"
   }
 ];
