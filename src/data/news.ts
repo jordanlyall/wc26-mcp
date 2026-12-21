@@ -2,6 +2,123 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "8429d005bc2f",
+    "title": "England assistant Barry on Ipswich job shortlist",
+    "date": "2026-12-21",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+    "summary": "England assistant Barry on Ipswich job shortlist",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "b039672c06a6",
+    "title": "Martinez confirmed as new USA manager",
+    "date": "2026-12-21",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Martinez confirmed as new USA manager",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "e1dfe49dc869",
+    "title": "Pocognoli - from humble beginnings to Scotland job",
+    "date": "2026-12-21",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Pocognoli - from humble beginnings to Scotland job",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "e1dfe49dc869",
+    "title": "Pocognoli on love for 'good project' and not being 'rigid' with tactics",
+    "date": "2026-12-21",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Pocognoli on love for 'good project' and not being 'rigid' with tactics",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "2b94f0b47f86",
+    "title": "O'Neill plays down McGregor injury fears - gossip",
+    "date": "2026-12-21",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo?at_medium=RSS&at_campaign=rss",
+    "summary": "O'Neill plays down McGregor injury fears - gossip",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "74515ad3c88b",
+    "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+    "date": "2026-12-21",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+    "summary": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "5b0c71cacbbd",
+    "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+    "date": "2026-12-21",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
+    "summary": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "ff33145c9ea7",
+    "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+    "date": "2026-12-21",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
+    "summary": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
+    "id": "7202a254ec3c",
+    "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+    "date": "2026-12-21",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+    "summary": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-21T17:42:25.429Z"
+  },
+  {
     "id": "013281309ad1",
     "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
     "date": "2026-12-20",
@@ -2028,70 +2145,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-21T15:58:44.818Z"
-  },
-  {
-    "id": "4d22b0eff5e0",
-    "title": "Bayern Munich confirm Harry Kane ‘out for next few months’ with ankle injury",
-    "date": "2026-11-20",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/20/harry-kane-ankle-ligament-injury-bayern-munich-england",
-    "summary": "Bayern Munich confirm Harry Kane ‘out for next few months’ with ankle injury",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-21T15:58:44.818Z"
-  },
-  {
-    "id": "9769e813624d",
-    "title": "Training hard and biding his time, Dele Alli has not given up on football yet",
-    "date": "2026-11-20",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/20/dele-alli-tottenham-mk-dons-england",
-    "summary": "Training hard and biding his time, Dele Alli has not given up on football yet",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-21T15:58:44.818Z"
-  },
-  {
-    "id": "7bb384634732",
-    "title": "Celtic's Baur out for 10 weeks, says O'Neill",
-    "date": "2026-11-20",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cvrlgx1l4lnlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Celtic's Baur out for 10 weeks, says O'Neill",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-20T16:49:37.776Z"
-  },
-  {
-    "id": "7bb384634732",
-    "title": "Celtic's Baur out for 10 weeks, says O'Neill",
-    "date": "2026-11-20",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cvrlgx1l4lnlo?at_medium=RSS&at_campaign=rss",
-    "summary": "Celtic's Baur out for 10 weeks, says O'Neill",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-20T16:49:37.776Z"
-  },
-  {
-    "id": "bb673728e4ad",
-    "title": "Bukayo Saka may not return for Arsenal before Christmas, Mikel Arteta admits",
-    "date": "2026-11-20",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/20/bukayo-saka-injury-may-not-play-arsenal-before-christmas-mikel-arteta",
-    "summary": "Bukayo Saka may not return for Arsenal before Christmas, Mikel Arteta admits",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-20T16:49:37.776Z"
   }
 ];
