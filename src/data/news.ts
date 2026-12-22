@@ -2,6 +2,97 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "d915d253f51c",
+    "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
+    "date": "2026-12-22",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
+    "summary": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
+    "id": "aa4ca03b5602",
+    "title": "Sources: Phil Neville among contenders for Columbus Flight coach job in NWSL",
+    "date": "2026-12-22",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50857647/phil-neville-columbus-flight-nwsl",
+    "summary": "Sources: Phil Neville among contenders for Columbus Flight coach job in NWSL",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
+    "id": "6cf8d46e3f7b",
+    "title": "Spain Supreme Court upholds Rubiales conviction for unsolicited kiss on Hermoso",
+    "date": "2026-12-22",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50857879/spain-supreme-court-upholds-rubiales-conviction-hermoso",
+    "summary": "Spain Supreme Court upholds Rubiales conviction for unsolicited kiss on Hermoso",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
+    "id": "29609b659d1b",
+    "title": "The teenager capped by three countries and tipped to replace Kane",
+    "date": "2026-12-22",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+    "summary": "The teenager capped by three countries and tipped to replace Kane",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
+    "id": "a8af215e0345",
+    "title": "Rooney to star in new BBC football quiz show ",
+    "date": "2026-12-22",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+    "summary": "Rooney to star in new BBC football quiz show ",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
+    "id": "eae98057b87e",
+    "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+    "date": "2026-12-22",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+    "summary": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
+    "id": "700dffd97c5c",
+    "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+    "date": "2026-12-21",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
+    "summary": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-22T15:40:07.762Z"
+  },
+  {
     "id": "8429d005bc2f",
     "title": "England assistant Barry on Ipswich job shortlist",
     "date": "2026-12-21",
@@ -2119,31 +2210,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-22T16:03:26.983Z"
-  },
-  {
-    "id": "35baf244b02b",
-    "title": "Evanilson and Kluivert sink Forest to earn Bournemouth ninth win in a row",
-    "date": "2026-11-21",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/21/bournemouth-nottingham-forest-premier-league-match-report",
-    "summary": "Evanilson and Kluivert sink Forest to earn Bournemouth ninth win in a row",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-22T16:03:26.983Z"
-  },
-  {
-    "id": "caf899c6c00b",
-    "title": "Bayern draw with Cologne as Kane picks up ankle injury",
-    "date": "2026-11-21",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2nz0lp32o?at_medium=RSS&at_campaign=rss",
-    "summary": "Bayern draw with Cologne as Kane picks up ankle injury",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-21T15:58:44.818Z"
   }
 ];
