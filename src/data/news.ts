@@ -2,6 +2,97 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "fccadc06a95d",
+    "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+    "date": "2026-12-23",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+    "summary": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
+    "id": "69c4f2560186",
+    "title": "Ipswich close to appointing England assistant Barry",
+    "date": "2026-12-22",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+    "summary": "Ipswich close to appointing England assistant Barry",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
+    "id": "57a343d66d32",
+    "title": "Man Utd consider move for England striker Toney",
+    "date": "2026-12-22",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+    "summary": "Man Utd consider move for England striker Toney",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
+    "id": "ef1d3e2f4e32",
+    "title": "Court upholds Rubiales conviction over World Cup kiss",
+    "date": "2026-12-22",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Court upholds Rubiales conviction over World Cup kiss",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
+    "id": "ef1d3e2f4e32",
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "date": "2026-12-22",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
+    "id": "a1ce541bd529",
+    "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+    "date": "2026-12-22",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+    "summary": "England assistant Anthony Barry in talks to become Ipswich manager",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
+    "id": "bdc2b0623c68",
+    "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+    "date": "2026-12-22",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+    "summary": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-23T15:37:35.511Z"
+  },
+  {
     "id": "d915d253f51c",
     "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
     "date": "2026-12-22",
@@ -2197,18 +2288,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-23T19:58:09.419Z"
-  },
-  {
-    "id": "ccc74ae7575a",
-    "title": "Scottish Football Podcast",
-    "date": "2026-11-22",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pp1j7j?at_medium=RSS&at_campaign=rss",
-    "summary": "Scottish Football Podcast",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-22T16:03:26.983Z"
   }
 ];
