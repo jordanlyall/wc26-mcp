@@ -2,6 +2,19 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "0c41abbf912d",
+    "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+    "date": "2026-12-25",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+    "summary": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-25T15:33:25.992Z"
+  },
+  {
     "id": "438d3a60e951",
     "title": "Barry to remain with England as Ipswich move off",
     "date": "2026-12-24",
@@ -2184,31 +2197,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-25T18:31:22.191Z"
-  },
-  {
-    "id": "e5cc0dba7466",
-    "title": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
-    "date": "2026-11-24",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/24/timothy-weah-i-dont-want-to-beg-to-be-back-in-the-national-team",
-    "summary": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-26T18:14:51.144Z"
-  },
-  {
-    "id": "81ea203f2c33",
-    "title": "Florian Wirtz hails Iraola and Klopp as he reaches new levels for Liverpool",
-    "date": "2026-11-24",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/24/florian-wirtz-hails-iraola-and-klopp-as-he-reaches-new-levels-for-liverpool",
-    "summary": "Florian Wirtz hails Iraola and Klopp as he reaches new levels for Liverpool",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-24T19:25:33.788Z"
   }
 ];
