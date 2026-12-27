@@ -2,6 +2,45 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "ebb3d2382bff",
+    "title": "Coventry City v Chelsea: Premier League – live",
+    "date": "2026-12-27",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+    "summary": "Coventry City v Chelsea: Premier League – live",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-27T15:11:04.141Z"
+  },
+  {
+    "id": "09470390073d",
+    "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "date": "2026-12-26",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+    "summary": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-27T15:11:04.141Z"
+  },
+  {
+    "id": "567d87a95d3c",
+    "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+    "date": "2026-12-26",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+    "summary": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-27T15:11:04.141Z"
+  },
+  {
     "id": "0c41abbf912d",
     "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
     "date": "2026-12-25",
@@ -2015,57 +2054,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-27T17:57:19.602Z"
-  },
-  {
-    "id": "065e5d78bdd7",
-    "title": "Thomas Frank earns first Crystal Palace win as McNeil cuts down Real Sociedad",
-    "date": "2026-11-26",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/26/crystal-palace-real-sociedad-europa-league-match-report",
-    "summary": "Thomas Frank earns first Crystal Palace win as McNeil cuts down Real Sociedad",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-27T17:57:19.602Z"
-  },
-  {
-    "id": "21116a46d6cc",
-    "title": "Calvert-Lewin signs new Leeds deal until 2029",
-    "date": "2026-11-26",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o?at_medium=RSS&at_campaign=rss",
-    "summary": "Calvert-Lewin signs new Leeds deal until 2029",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-26T18:14:51.144Z"
-  },
-  {
-    "id": "decd99bddcb1",
-    "title": "Germany's Freigang given 16-month ban over drugs test issues",
-    "date": "2026-11-26",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o?at_medium=RSS&at_campaign=rss",
-    "summary": "Germany's Freigang given 16-month ban over drugs test issues",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-26T18:14:51.144Z"
-  },
-  {
-    "id": "decd99bddcb1",
-    "title": "Germany's Freigang given 16-month ban over drugs test issues",
-    "date": "2026-11-26",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o?at_medium=RSS&at_campaign=rss",
-    "summary": "Germany's Freigang given 16-month ban over drugs test issues",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-26T18:14:51.144Z"
   }
 ];
