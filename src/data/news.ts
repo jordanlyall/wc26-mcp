@@ -2,6 +2,71 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "5e759d7b239c",
+    "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+    "date": "2026-12-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+    "summary": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-28T18:45:50.925Z"
+  },
+  {
+    "id": "1d6e2500e21c",
+    "title": "Rashford raising United from the depths would be a fine redemption arc",
+    "date": "2026-12-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+    "summary": "Rashford raising United from the depths would be a fine redemption arc",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-28T18:45:50.925Z"
+  },
+  {
+    "id": "af7d67a5d4ef",
+    "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+    "date": "2026-12-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+    "summary": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-28T18:45:50.925Z"
+  },
+  {
+    "id": "cfbb358ac485",
+    "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+    "date": "2026-12-27",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+    "summary": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-28T18:45:50.925Z"
+  },
+  {
+    "id": "190d4b2ea1a4",
+    "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+    "date": "2026-12-27",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+    "summary": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-28T18:45:50.925Z"
+  },
+  {
     "id": "ebb3d2382bff",
     "title": "Coventry City v Chelsea: Premier League – live",
     "date": "2026-12-27",
@@ -2002,57 +2067,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-28T16:42:49.765Z"
-  },
-  {
-    "id": "07b2a8072b48",
-    "title": "Goodwin backs Sapsford for Australia call-up - gossip",
-    "date": "2026-11-27",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c95y127xxye5o?at_medium=RSS&at_campaign=rss",
-    "summary": "Goodwin backs Sapsford for Australia call-up - gossip",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-27T17:57:19.602Z"
-  },
-  {
-    "id": "51da42148495",
-    "title": "Ipswich Women sign Ademiluyi for record fee",
-    "date": "2026-11-27",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c3x29q4nwe1ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Ipswich Women sign Ademiluyi for record fee",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-27T17:57:19.602Z"
-  },
-  {
-    "id": "0380417fb4b6",
-    "title": "Liam Delap’s struggles are symbolic of damaging Chelsea churn",
-    "date": "2026-11-27",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/27/liam-delap-struggles-damaging-chelsea-churn",
-    "summary": "Liam Delap’s struggles are symbolic of damaging Chelsea churn",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-27T17:57:19.602Z"
-  },
-  {
-    "id": "5bd018728d7a",
-    "title": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
-    "date": "2026-11-27",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
-    "summary": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-27T17:57:19.602Z"
   }
 ];
