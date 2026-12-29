@@ -2,6 +2,45 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "9350e0715bda",
+    "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+    "date": "2026-12-29",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Balogun World Cup ban row backfired on USA - Pochettino",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-29T16:18:43.190Z"
+  },
+  {
+    "id": "f2447bf263d7",
+    "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+    "date": "2026-12-29",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+    "summary": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-29T16:18:43.190Z"
+  },
+  {
+    "id": "3b6047418c19",
+    "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+    "date": "2026-12-28",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+    "summary": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-29T16:18:43.190Z"
+  },
+  {
     "id": "5e759d7b239c",
     "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
     "date": "2026-12-28",
@@ -1989,83 +2028,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-29T16:49:12.840Z"
-  },
-  {
-    "id": "76f3f93c4b54",
-    "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-    "date": "2026-11-28",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
-    "summary": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-29T16:49:12.840Z"
-  },
-  {
-    "id": "3bd55c8da4bb",
-    "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
-    "date": "2026-11-28",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-    "summary": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-29T16:49:12.840Z"
-  },
-  {
-    "id": "9a3aa39c999c",
-    "title": "England call up Wubben-Moy for World Cup play-off",
-    "date": "2026-11-28",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-    "summary": "England call up Wubben-Moy for World Cup play-off",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-28T16:42:49.765Z"
-  },
-  {
-    "id": "9a3aa39c999c",
-    "title": "England call up Wubben-Moy for World Cup play-off",
-    "date": "2026-11-28",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-    "summary": "England call up Wubben-Moy for World Cup play-off",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-28T16:42:49.765Z"
-  },
-  {
-    "id": "94bd2925055f",
-    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-    "date": "2026-11-28",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-    "summary": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-28T16:42:49.765Z"
-  },
-  {
-    "id": "1f310e352132",
-    "title": "Steph Catley celebrates milestone as Matildas battle past Colombia in feisty Canberra friendly",
-    "date": "2026-11-28",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/28/steph-catley-celebrates-milestone-as-matildas-battle-past-colombia-in-feisty-canberra-friendly",
-    "summary": "Steph Catley celebrates milestone as Matildas battle past Colombia in feisty Canberra friendly",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-28T16:42:49.765Z"
   }
 ];
