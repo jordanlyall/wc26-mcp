@@ -2,6 +2,32 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "3c77354556cb",
+    "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+    "date": "2026-12-30",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+    "summary": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-30T15:53:36.587Z"
+  },
+  {
+    "id": "7df0ee718230",
+    "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+    "date": "2026-12-30",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+    "summary": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-30T15:53:36.587Z"
+  },
+  {
     "id": "9350e0715bda",
     "title": "Balogun World Cup ban row backfired on USA - Pochettino",
     "date": "2026-12-29",
@@ -1976,57 +2002,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-11-30T20:58:49.244Z"
-  },
-  {
-    "id": "50394592440d",
-    "title": "Will Wilkinson's story lead to a sixth World Cup? ",
-    "date": "2026-11-29",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Will Wilkinson's story lead to a sixth World Cup? ",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-29T16:49:12.840Z"
-  },
-  {
-    "id": "50394592440d",
-    "title": "Will Wilkinson's story lead to a sixth World Cup? ",
-    "date": "2026-11-29",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Will Wilkinson's story lead to a sixth World Cup? ",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-29T16:49:12.840Z"
-  },
-  {
-    "id": "6d224fd0ae86",
-    "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
-    "date": "2026-11-29",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Stopping Pajor key to Republic of Ireland World Cup hopes",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-29T16:49:12.840Z"
-  },
-  {
-    "id": "b702b31abbce",
-    "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
-    "date": "2026-11-29",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
-    "summary": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-29T16:49:12.840Z"
   }
 ];
