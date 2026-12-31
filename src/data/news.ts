@@ -2,6 +2,32 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "63d367654046",
+    "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+    "date": "2026-12-31",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+    "summary": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-31T16:07:27.136Z"
+  },
+  {
+    "id": "636db298b424",
+    "title": "January transfer window 2027: what every Premier League club wants",
+    "date": "2026-12-31",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+    "summary": "January transfer window 2027: what every Premier League club wants",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2026-12-31T16:07:27.136Z"
+  },
+  {
     "id": "3c77354556cb",
     "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
     "date": "2026-12-30",
@@ -1989,18 +2015,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-12-02T05:32:49.492Z"
-  },
-  {
-    "id": "695174710ca9",
-    "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
-    "date": "2026-11-30",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-    "summary": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-11-30T20:58:49.244Z"
   }
 ];
