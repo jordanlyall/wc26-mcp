@@ -2,6 +2,45 @@ import type { NewsItem } from "../types/index.js";
 
 export const news: NewsItem[] = [
   {
+    "id": "a2ad5232165a",
+    "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+    "date": "2027-01-02",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
+    "summary": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2027-01-02T15:11:45.122Z"
+  },
+  {
+    "id": "2c8cc7aab7f8",
+    "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+    "date": "2027-01-01",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+    "summary": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2027-01-02T15:11:45.122Z"
+  },
+  {
+    "id": "3e0f956f6a2b",
+    "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+    "date": "2027-01-01",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+    "summary": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+    "categories": [
+      "general"
+    ],
+    "related_teams": [],
+    "fetched_at": "2027-01-02T15:11:45.122Z"
+  },
+  {
     "id": "86f01249fafb",
     "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
     "date": "2027-01-01",
@@ -1846,83 +1885,5 @@ export const news: NewsItem[] = [
     ],
     "related_teams": [],
     "fetched_at": "2026-12-04T16:43:46.199Z"
-  },
-  {
-    "id": "e0bb2e3c1dfb",
-    "title": "Cutting edge proves costly for 'surprised' Scotland",
-    "date": "2026-12-02",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Cutting edge proves costly for 'surprised' Scotland",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-12-03T09:59:10.076Z"
-  },
-  {
-    "id": "c33a59225df4",
-    "title": "Bournemouth’s winning run ends in gritty Brighton draw as Tuchel watches on",
-    "date": "2026-12-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/02/bournemouth-brighton-premier-league-match-report",
-    "summary": "Bournemouth’s winning run ends in gritty Brighton draw as Tuchel watches on",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-12-03T09:59:10.076Z"
-  },
-  {
-    "id": "13b4b7241285",
-    "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
-    "date": "2026-12-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
-    "summary": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-12-03T09:59:10.076Z"
-  },
-  {
-    "id": "c8ca1fafde6b",
-    "title": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
-    "date": "2026-12-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/02/football-prophecies-the-grandchildren-who-were-correctly-predicted-to-play-for-their-country",
-    "summary": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-12-03T09:59:10.076Z"
-  },
-  {
-    "id": "ce9d613f76ef",
-    "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-    "date": "2026-12-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
-    "summary": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-12-03T09:59:10.076Z"
-  },
-  {
-    "id": "59766aa3f4be",
-    "title": "Another Copa América in the US proves world soccer’s priority is money, not growth",
-    "date": "2026-12-02",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
-    "summary": "Another Copa América in the US proves world soccer’s priority is money, not growth",
-    "categories": [
-      "general"
-    ],
-    "related_teams": [],
-    "fetched_at": "2026-12-03T09:59:10.076Z"
   }
 ];
